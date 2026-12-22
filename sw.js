@@ -1,6 +1,6 @@
 // Offline cache for the iPhone (Home Screen) version. The app never fetches data from the network;
 // this only keeps the app's own files on the phone so it opens with no signal.
-var CACHE = 'pdlt-v0.3.5-ios2';
+var CACHE = 'pdlt-0.4.0-direct-test';
 var FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
