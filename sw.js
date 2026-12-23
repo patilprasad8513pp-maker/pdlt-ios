@@ -1,6 +1,6 @@
 // Offline cache for the iPhone (Home Screen) version. The app never fetches data from the network;
 // this only keeps the app's own files on the phone so it opens with no signal.
-var CACHE = 'pdlt-0.4.0-direct-test-2';
+var CACHE = 'pdlt-0.5.0-build13';
 var FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 // Fetch every file fresh. The browser and the host may keep a copy for 10 minutes, and a stale page saved here
 // under the new version's name would stay until the next version.
